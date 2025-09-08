@@ -1,0 +1,85 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container as a grid with areas */
+.container {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "mongo express"
+    "react node";
+  gap: 25px;
+  width: 80%;
+  max-width: 1000px;
+}
+
+/* Common styles for each box */
+.container > div {
+  background: #fff;
+  border-radius: 15px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.container > div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* Logo image */
+.logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* Text styles */
+p {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+h1 {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+/* Grid placement */
+.Mongo_container {
+  grid-area: mongo;
+  border-top: 5px solid #4db33d;
+}
+
+.Express_container {
+  grid-area: express;
+  border-top: 5px solid #000000;
+}
+
+.React_container {
+  grid-area: react;
+  border-top: 5px solid #61dafb;
+}
+
+.Node_container {
+  grid-area: node;
+  border-top: 5px solid #68a063;
+}
